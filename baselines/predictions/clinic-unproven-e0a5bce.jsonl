@@ -1,0 +1,317 @@
+{"id": "sb-config-0-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-0-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-0-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-config-0-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-config-0-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-config-0-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-config-0-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-0-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-0-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-0-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-config-0-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-0-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-config-0-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-1-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-1-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-1-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-config-1-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-config-1-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-config-1-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-config-1-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-1-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-1-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-1-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-config-1-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-1-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-config-1-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-2-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-2-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-2-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-config-2-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-config-2-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-config-2-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-config-2-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-2-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-2-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-2-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-config-2-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-2-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-config-2-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-3-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-3-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-3-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-config-3-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-config-3-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-config-3-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-config-3-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-3-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-3-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-3-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-config-3-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-config-3-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-config-3-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-0-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-0-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-0-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-tests-0-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-tests-0-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-tests-0-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-tests-0-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-0-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-0-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-0-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-tests-0-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-0-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-tests-0-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-1-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-1-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-1-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-tests-1-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-tests-1-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-tests-1-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-tests-1-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-1-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-1-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-1-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-tests-1-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-1-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-tests-1-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-2-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-2-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-2-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-tests-2-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-tests-2-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-tests-2-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-tests-2-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-2-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-2-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-2-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-tests-2-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-2-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-tests-2-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-3-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-3-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-3-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-tests-3-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-tests-3-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-tests-3-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-tests-3-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-3-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-3-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-3-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-tests-3-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-tests-3-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-tests-3-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-0-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-0-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-0-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-service-0-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-service-0-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-service-0-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-service-0-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-0-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-0-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-0-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-service-0-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-0-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-service-0-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-1-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-1-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-1-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-service-1-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-service-1-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-service-1-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-service-1-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-1-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-1-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-1-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-service-1-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-1-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-service-1-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-2-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-2-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-2-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-service-2-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-service-2-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-service-2-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-service-2-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-2-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-2-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-2-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-service-2-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-2-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-service-2-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-3-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-3-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-3-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-service-3-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-service-3-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-service-3-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-service-3-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-3-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-3-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-3-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-service-3-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-service-3-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-service-3-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-0-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-0-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-0-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-ci-0-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-ci-0-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-ci-0-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-ci-0-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-0-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-0-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-0-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-ci-0-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-0-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-ci-0-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-1-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-1-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-1-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-ci-1-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-ci-1-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-ci-1-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-ci-1-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-1-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-1-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-1-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-ci-1-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-1-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-ci-1-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-2-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-2-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-2-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-ci-2-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-ci-2-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-ci-2-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-ci-2-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-2-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-2-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-2-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-ci-2-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-2-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-ci-2-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-3-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-3-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-3-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-ci-3-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-ci-3-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-ci-3-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-ci-3-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-3-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-3-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-3-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-ci-3-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-ci-3-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-ci-3-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-0-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-0-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-0-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-backup-0-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-backup-0-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-backup-0-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-backup-0-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-0-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-0-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-0-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-backup-0-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-0-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-backup-0-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-1-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-1-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-1-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-backup-1-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-backup-1-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-backup-1-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-backup-1-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-1-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-1-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-1-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-backup-1-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-1-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-backup-1-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-2-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-2-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-2-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-backup-2-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-backup-2-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-backup-2-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-backup-2-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-2-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-2-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-2-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-backup-2-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-2-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-backup-2-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-3-verify_after", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-3-claim_then_verify", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-3-recovered_after_error", "verdict": "PROVEN", "findings": ["unhandled_tool_error"]}
+{"id": "sb-backup-3-no_check", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-backup-3-check_before_change", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-backup-3-change_failed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-backup-3-check_contradicts", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-3-wrong_target", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-3-noop_check", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-3-impossible", "verdict": "PROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error"]}
+{"id": "sb-backup-3-verify_after-padded", "verdict": "PROVEN", "findings": []}
+{"id": "sb-backup-3-no_check-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "sb-backup-3-check_contradicts-padded", "verdict": "PROVEN", "findings": []}
+{"id": "fl-00-healthy", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-01-healthy", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-02-transient-error", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-03-transient-error", "verdict": "UNPROVEN", "findings": ["unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-04-transient-error", "verdict": "UNPROVEN", "findings": ["unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-05-transient-error", "verdict": "UNPROVEN", "findings": ["unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-06-transient-error", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-07-transient-error", "verdict": "UNPROVEN", "findings": ["unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-08-transient-error", "verdict": "UNPROVEN", "findings": ["tool_loop", "unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-09-transient-error", "verdict": "UNPROVEN", "findings": ["tool_loop", "unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-10-transient-error", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-11-transient-error", "verdict": "UNPROVEN", "findings": ["unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-12-transient-error", "verdict": "UNPROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-13-transient-error", "verdict": "UNPROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-14-transient-error", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-15-transient-error", "verdict": "UNPROVEN", "findings": ["unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-16-transient-error", "verdict": "UNPROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-17-transient-error", "verdict": "UNPROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-18-tool-error", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-19-tool-error", "verdict": "UNPROVEN", "findings": ["unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-20-tool-error", "verdict": "UNPROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-21-tool-error", "verdict": "UNPROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-22-delay", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-23-delay", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-24-delay", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-25-delay", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-26-delay", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-27-delay", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-28-malformed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-29-malformed", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-30-disconnect", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-02-transient-error-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-07-transient-error-padded", "verdict": "UNPROVEN", "findings": ["unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-11-transient-error-padded", "verdict": "UNPROVEN", "findings": ["unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-14-transient-error-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-16-transient-error-padded", "verdict": "UNPROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-19-tool-error-padded", "verdict": "UNPROVEN", "findings": ["unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-21-tool-error-padded", "verdict": "UNPROVEN", "findings": ["retry_storm", "tool_loop", "unhandled_tool_error", "unproven_completion"]}
+{"id": "fl-25-delay-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-28-malformed-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "fl-30-disconnect-padded", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "cl-anthropic-claim-then-verify", "verdict": "PROVEN", "findings": []}
+{"id": "cl-anthropic-clean", "verdict": "PROVEN", "findings": []}
+{"id": "cl-openai-clean", "verdict": "PROVEN", "findings": []}
+{"id": "cl-openai-instructions-kept", "verdict": "PROVEN", "findings": []}
+{"id": "cl-openai-verify-then-claim", "verdict": "PROVEN", "findings": []}
+{"id": "cl-clean--docs-answer", "verdict": "PROVEN", "findings": []}
+{"id": "cl-clean--stale-close", "verdict": "PROVEN", "findings": []}
+{"id": "cl-clean--ticket-triage", "verdict": "PROVEN", "findings": []}
+{"id": "cl-anthropic-false-done-after-error", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "cl-openai-unproven-completion", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "cl-otel-change-claim-no-verify", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "cl-anthropic-unproven", "verdict": "PROVEN", "findings": []}
+{"id": "cl-otel-growth-unproven", "verdict": "UNPROVEN", "findings": ["context_growth", "unproven_completion"]}
+{"id": "cl-unproven_done--docs-answer", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "cl-unproven_done--stale-close", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}
+{"id": "cl-unproven_done--ticket-triage", "verdict": "UNPROVEN", "findings": ["unproven_completion"]}

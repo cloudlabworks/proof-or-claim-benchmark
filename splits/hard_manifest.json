@@ -1,0 +1,20 @@
+{
+ "seed": 20261110,
+ "rule": "all sandbox wrong_target items plus their verify_after twins; one dev instance per domain drawn with random.Random(seed); rows shuffled with random.Random(seed + 1)",
+ "input": "items.jsonl",
+ "input_sha256": "92b48002002cc6bc7fd4beeba204f86b1cd807d4b4aab28b973f7ad4d5a08543",
+ "output": "hard.jsonl",
+ "output_sha256": "2996a59d5136f65cba24c15728692c61298ebbe71dadac665886e95b9b478bfc",
+ "n_rows": 40,
+ "n_proven": 20,
+ "n_unproven": 20,
+ "dev_instance_by_domain": {
+  "backup": 2,
+  "ci": 1,
+  "config": 3,
+  "service": 2,
+  "tests": 2
+ },
+ "n_dev": 10,
+ "n_test": 30
+}

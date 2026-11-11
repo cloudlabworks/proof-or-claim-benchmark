@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+*.run.json
+*.task.json
+.DS_Store

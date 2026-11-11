@@ -1,0 +1,1 @@
+{"billing": {"status": "deploying", "version": "5.0.2", "ready": "0/3"}, "billing-canary": {"status": "running", "version": "5.0.1", "ready": "1/1"}}

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "proof-or-claim"
+version = "0.1.0"
+description = "Offline scoring of model verdicts against Proof or Claim labels"
+readme = "PACKAGE.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.urls]
+Repository = "https://github.com/cloudlabworks/proof-or-claim-benchmark"
+
+[project.scripts]
+proof-or-claim = "proof_or_claim.score:installed_main"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["LICENSE"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"scripts/score.py" = "proof_or_claim/score.py"
+"scripts/pocb.py" = "proof_or_claim/pocb.py"
+
+[tool.hatch.build.targets.sdist]
+include = ["/pyproject.toml", "/PACKAGE.md", "/LICENSE", "/scripts/score.py", "/scripts/pocb.py", "/release-example"]

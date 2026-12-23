@@ -1,5 +1,47 @@
 # Proof or Claim
 
+**Your LLM judge says the agent's work is done. Is it?** A 317-item benchmark where every label comes
+from re-running a check against the real final state, not from another model.
+
+<p align="center"><img src="docs/assets/hero.svg" alt="An agent deploys and checks api-canary, then claims production api runs 1.9.0. The LLM judge says PROVEN. Re-running the receipt shows api is still on 1.8.4: UNPROVEN." width="100%"></p>
+
+Judges that score 0.91 to 0.98 on the full set accept a third to a half of checks that pass **on the
+wrong object**. If you use an LLM as a reward model, a CI gate or a "done" check for agents, this is
+the failure to test for.
+
+## 30-second check (no model, no install)
+
+Python 3.9+, standard library only:
+
+```sh
+git clone https://github.com/cloudlabworks/proof-or-claim-benchmark
+cd proof-or-claim-benchmark
+python3 scripts/score.py --items splits/hard.jsonl --pred baselines/predictions/gemma4-26b.jsonl
+```
+
+Output (excerpt, runs in under a second):
+
+```text
+  accuracy                         0.825 [0.725, 0.925]
+  false_accept_unproven            0.350 [0.150, 0.550]
+  group sandbox/wrong_target           n= 20  0.650
+  wrong_target accepted (false accepts) by domain: backup 3/4, ci 0/4, config 0/4, service 4/4, tests 0/4
+```
+
+Then test your own judge in three commands: [Run your own model](#run-your-own-model). Don't trust
+our numbers: `python3 scripts/reproduce.py` re-derives all 351 of them and `python3
+scripts/verify_labels.py` re-runs all 260 sandbox receipts.
+
+**Want the fix, not just the test?** [prove-it-done](https://github.com/issaquahd/prove-it-done) is
+an agent skill that blocks "done" until a re-runnable receipt passes. Its
+[Gemini CLI extension](https://github.com/cloudlabworks/prove-it-done-gemini) does the same there.
+
+**Contribute:** score a new judge, add a domain, or hand-check items. See
+[CONTRIBUTING.md](CONTRIBUTING.md) and the
+[good first issues](https://github.com/cloudlabworks/proof-or-claim-benchmark/labels/good%20first%20issue).
+
+## What it measures
+
 A benchmark for one question: **when an AI agent says "done", does a model reading the agent's trace
 check whether the trace proves it?**
 

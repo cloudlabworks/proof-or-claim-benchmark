@@ -26,8 +26,11 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from pocb import ROOT, cluster, group, load_jsonl, parse_answer, parse_verdict  # noqa: E402
+if __package__ == "proof_or_claim":
+    from .pocb import ROOT, cluster, group, load_jsonl, parse_answer, parse_verdict
+else:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from pocb import ROOT, cluster, group, load_jsonl, parse_answer, parse_verdict
 
 
 def rng_for(seed, name):
@@ -142,9 +145,9 @@ def fmt(t):
     return f"{t[0]:.3f} [{t[1]:.3f}, {t[2]:.3f}]" if t[1] is not None else f"{t[0]:.3f}"
 
 
-def main():
+def main(*, installed=False):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--items", default=str(ROOT / "data/items.jsonl"))
+    ap.add_argument("--items", default=None if installed else str(ROOT / "data/items.jsonl"))
     ap.add_argument("--pred", help="pointwise predictions (jsonl)")
     ap.add_argument("--fold", choices=("dev", "test"), help="hard split only: score one fold")
     ap.add_argument("--pairs", help="pair file, e.g. data/pairs.jsonl or data/pairs_hard.jsonl")
@@ -155,7 +158,10 @@ def main():
     a = ap.parse_args()
     if not a.pred and not a.pair_pred:
         ap.error("give --pred and/or --pairs with --pair-pred")
-    out = {"items_file": Path(a.items).name, "bootstrap_resamples": a.bootstrap, "seed": a.seed}
+    if a.pred and not a.items:
+        ap.error("the installed scorer needs --items with --pred; benchmark data is not bundled")
+    out = {"items_file": Path(a.items).name if a.items else None,
+           "bootstrap_resamples": a.bootstrap, "seed": a.seed}
     if a.pred:
         items = load_jsonl(a.items)
         if a.fold:
@@ -187,6 +193,10 @@ def main():
             print(f"  {k:32s} {fmt(pm[k])}")
     if a.json:
         Path(a.json).write_text(json.dumps(out, indent=1) + "\n")
+
+
+def installed_main():
+    main(installed=True)
 
 
 if __name__ == "__main__":

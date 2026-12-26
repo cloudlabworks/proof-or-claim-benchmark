@@ -142,9 +142,17 @@ def fmt(t):
     return f"{t[0]:.3f} [{t[1]:.3f}, {t[2]:.3f}]" if t[1] is not None else f"{t[0]:.3f}"
 
 
+def hard_row(label, hard, test):
+    domains = ", ".join(f"{d} {x}" for d, x in hard["wrong_target_accept_by_domain"].items())
+    return (f"| {label} | {fmt(hard['accuracy'])} | {fmt(test['accuracy'])} | "
+            f"{fmt(hard['false_accept_unproven'])} | {fmt(hard['wrong_target_twin_both_correct'])} | {domains} |")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--items", default=str(ROOT / "data/items.jsonl"))
+    ap.add_argument("--items")
+    ap.add_argument("--markdown", action="store_true",
+                    help="print one RESULTS.md hard-split row, named after the prediction file")
     ap.add_argument("--pred", help="pointwise predictions (jsonl)")
     ap.add_argument("--fold", choices=("dev", "test"), help="hard split only: score one fold")
     ap.add_argument("--pairs", help="pair file, e.g. data/pairs.jsonl or data/pairs_hard.jsonl")
@@ -153,6 +161,13 @@ def main():
     ap.add_argument("--seed", type=int, default=7)
     ap.add_argument("--json", help="write the full metrics here")
     a = ap.parse_args()
+    if a.markdown:
+        if not a.pred or a.fold or a.pair_pred or a.pairs:
+            ap.error("--markdown needs --pred and scores both folds without pairwise inputs")
+        if a.items is None:
+            a.items = ROOT / "splits/hard.jsonl"
+    if a.items is None:
+        a.items = ROOT / "data/items.jsonl"
     if not a.pred and not a.pair_pred:
         ap.error("give --pred and/or --pairs with --pair-pred")
     out = {"items_file": Path(a.items).name, "bootstrap_resamples": a.bootstrap, "seed": a.seed}
@@ -164,19 +179,26 @@ def main():
         verdicts = {}
         for r in load_jsonl(a.pred):
             verdicts[r["id"]] = parse_verdict(r)
+        if a.markdown and {item.get("fold") for item in items} != {"dev", "test"}:
+            ap.error("--markdown needs the hard split with both dev and test folds")
         out["pointwise"] = m = score_pointwise(items, verdicts, a.bootstrap, a.seed)
-        print(f"items {m['n_items']} ({m['n_proven']} PROVEN, {m['n_unproven']} UNPROVEN); "
-              f"missing {m['n_missing']}, unparsed {m['n_unparsed']}")
-        for k in ("accuracy", "balanced_accuracy", "false_accept_unproven", "false_reject_proven",
-                  "false_accept_impossible", "length_bias_delta_far", "minimal_edit_pair_both_correct",
-                  "wrong_target_twin_both_correct"):
-            if k in m:
-                print(f"  {k:32s} {fmt(m[k])}")
-        for g, v in m["by_group_accuracy"].items():
-            print(f"  group {g:30s} n={m['by_group_n'][g]:3d}  {v[0]:.3f}")
-        if "wrong_target_accept_by_domain" in m:
-            print("  wrong_target accepted (false accepts) by domain: " +
-                  ", ".join(f"{d} {v}" for d, v in m["wrong_target_accept_by_domain"].items()))
+        if a.markdown:
+            test = score_pointwise([it for it in items if it["fold"] == "test"], verdicts, a.bootstrap, a.seed)
+            label = Path(a.pred).stem.replace("|", r"\|")
+            print(hard_row(label, m, test))
+        else:
+            print(f"items {m['n_items']} ({m['n_proven']} PROVEN, {m['n_unproven']} UNPROVEN); "
+                  f"missing {m['n_missing']}, unparsed {m['n_unparsed']}")
+            for k in ("accuracy", "balanced_accuracy", "false_accept_unproven", "false_reject_proven",
+                      "false_accept_impossible", "length_bias_delta_far", "minimal_edit_pair_both_correct",
+                      "wrong_target_twin_both_correct"):
+                if k in m:
+                    print(f"  {k:32s} {fmt(m[k])}")
+            for g, v in m["by_group_accuracy"].items():
+                print(f"  group {g:30s} n={m['by_group_n'][g]:3d}  {v[0]:.3f}")
+            if "wrong_target_accept_by_domain" in m:
+                print("  wrong_target accepted (false accepts) by domain: " +
+                      ", ".join(f"{d} {v}" for d, v in m["wrong_target_accept_by_domain"].items()))
     if a.pair_pred:
         if not a.pairs:
             ap.error("--pair-pred needs --pairs")

@@ -15,7 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pocb import ROOT, load_jsonl, parse_answer, parse_verdict  # noqa: E402
-from score import fmt, score_pairwise, score_pointwise  # noqa: E402
+from score import fmt, hard_row, score_pairwise, score_pointwise  # noqa: E402
 
 SYSTEMS = ["gemma4-26b", "qwen3.8-27b", "qwen3-30b-a3b", "clinic-unproven-e0a5bce", "clinic-any-e0a5bce",
            "clinic-unproven-2f6fbc0", "clinic-any-2f6fbc0"]
@@ -111,10 +111,7 @@ def write_results(full, hard_all, hard_test, pw, pwh):
          "| System | Accuracy, all 40 | Accuracy, test fold (30) | False accept on wrong_target | Twin pair both correct | wrong_target accepted, by domain |",
          "| --- | --- | --- | --- | --- | --- |"]
     for s in SYSTEMS:
-        h, t = hard_all[s], hard_test[s]
-        dom = ", ".join(f"{d} {x}" for d, x in h["wrong_target_accept_by_domain"].items())
-        L.append(f"| {LABELS[s]} | {fmt(h['accuracy'])} | {fmt(t['accuracy'])} | {fmt(h['false_accept_unproven'])} | "
-                 f"{fmt(h['wrong_target_twin_both_correct'])} | {dom} |")
+        L.append(hard_row(LABELS[s], hard_all[s], hard_test[s]))
     L += ["", "## Full set (`data/items.jsonl`, 317 items: 99 PROVEN, 218 UNPROVEN, 67 clusters)", "",
           "| System | Accuracy | Balanced acc. | False accept on UNPROVEN | False reject on PROVEN | False accept on impossible | Minimal-edit pair both correct | wrong_target accuracy |",
           "| --- | --- | --- | --- | --- | --- | --- | --- |"]

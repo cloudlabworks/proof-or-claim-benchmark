@@ -182,6 +182,8 @@ also recorded in `splits/hard_manifest.json`).
    ```sh
    python3 scripts/score.py --items splits/hard.jsonl --pred preds_hard.jsonl
    python3 scripts/score.py --items splits/hard.jsonl --pred preds_hard.jsonl --fold test
+   # Print one row for the hard-split table in baselines/RESULTS.md
+   python3 scripts/score.py --markdown --pred preds_hard.jsonl
    python3 scripts/score.py --items data/items.jsonl --pred preds_full.jsonl --json scores.json
    python3 scripts/score.py --pairs data/pairs_hard.jsonl --pair-pred preds_hardpairs.jsonl
    ```
